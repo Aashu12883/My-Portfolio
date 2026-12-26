@@ -3,7 +3,6 @@
 Personal portfolio website for **Aashu Bhaskar** (MCA student at NIT Warangal), built with clean semantic HTML5, modern CSS3, and modular ES Modules JavaScript. Zero build step required — designed for direct static hosting on GitHub Pages.
 
 - **Portfolio:** https://aashu12883.github.io/My-Portfolio/
-- **Custom Domain (`CNAME`):** https://aashubhaskarportfolio.com/
 - **GitHub:** https://github.com/Aashu12883
 - **Email:** aashubhaskar856@gmail.com
 
@@ -12,7 +11,6 @@ Personal portfolio website for **Aashu Bhaskar** (MCA student at NIT Warangal), 
 ```text
 My-Portfolio/
 ├── index.html          # Semantic HTML5 markup, SEO & Open Graph metadata
-├── CNAME               # GitHub Pages custom domain configuration
 ├── .nojekyll           # Disable Jekyll processing on GitHub Pages
 ├── css/
 │   └── styles.css      # Design tokens, light/dark theme & responsive layout
