@@ -51,7 +51,7 @@ export const PROJECTS = [
     description:
       'A full-stack RAG study assistant that converts uploaded PDFs into grounded AI chat, summaries, concept explanations, flashcards, and quizzes while tracking learning progress.',
     highlights: [
-      'Uploads PDFs to Vercel Blob storage, extracts text, chunks content, and generates vector embeddings bound to document and user IDs.',
+      'Uploads PDFs to Vercel Blob storage, extracts text, chunks content, and generates vector embeddings using Gemini’s gemini-embedding-001 model.',
       'Performs semantic retrieval with MongoDB Atlas Vector Search filtered by both documentId and userId to preserve data isolation.',
       'Generates document-grounded chat responses, summaries, explanations, flashcards, and quizzes using Gemini AI.',
       'JWT-protected REST API covering authentication, documents, AI tools, flashcards, quizzes, and progress tracking.',
@@ -71,9 +71,9 @@ export const PROJECTS = [
       'Axios',
     ],
     githubUrl: 'https://github.com/Aashu12883/ai-learning-platform',
-    liveUrl: '',
+    liveUrl: 'https://ai-learning-platform-green-alpha.vercel.app/register',
     statusNote: '',
-    meta: 'MERN · Vector Search',
+    meta: 'Live · RAG + Vector Search',
   },
   {
     id: 'social-media-scheduler',
@@ -155,9 +155,9 @@ export const PROJECTS = [
     description:
       'An end-to-end regression project predicting food delivery time in minutes from order distance, weather, road traffic, time of day, and delivery-agent features.',
     highlights: [
-      'Cleaned messy raw strings and missing values and engineered Haversine distance (distance_km) and order_hour features.',
-      'Encoded categorical features (ordinal for traffic density, one-hot for others) and evaluated Linear Regression, Decision Tree, Random Forest, and XGBoost.',
-      'Tuned XGBoost achieved Test R² = 0.83 and Test RMSE = 3.91 minutes (outperforming baseline Linear Regression at R² = 0.57, RMSE = 6.21 min).',
+      'Worked on a dataset of 45,593 records and 20 features; cleaned raw strings, handled missing values, and engineered Haversine distance (distance_km) and order_hour features.',
+      'Applied StandardScaler, OrdinalEncoder (traffic density), and OneHotEncoder, then evaluated Linear Regression, Decision Tree, Random Forest, and XGBoost.',
+      'Tuned XGBoost via RandomizedSearchCV achieved Test R² = 0.83 and Test RMSE = 3.91 minutes (outperforming baseline Linear Regression at R² = 0.57, RMSE = 6.21 min).',
       'Saved the trained model and scaler with joblib for repeatable inference.',
     ],
     architectureNote:

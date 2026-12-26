@@ -994,6 +994,10 @@ ul {
   margin-bottom: 12px;
 }
 
+.timeline-org:last-child {
+  margin-bottom: 0;
+}
+
 .timeline-desc {
   font-size: 0.94rem;
   color: var(--text-secondary);

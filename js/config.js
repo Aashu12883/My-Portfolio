@@ -10,10 +10,10 @@ export const PORTFOLIO_CONFIG = {
     githubUrl: 'https://github.com/Aashu12883',
     // Add your LinkedIn profile URL here when ready (e.g. 'https://www.linkedin.com/in/your-handle/')
     // When empty, LinkedIn links are hidden cleanly so there are no broken links.
-    linkedinUrl: '',
+    linkedinUrl: 'https://www.linkedin.com/in/aashu-bhaskar75',
     // Place your real resume PDF in ./assets/ (e.g. './assets/Aashu_Bhaskar_Resume.pdf')
     // and set the path below. Leave empty to avoid serving a fake/placeholder download.
-    resumeUrl: '',
+    resumeUrl: './assets/Aashu_Bhaskar_Resume.pdf',
     resumeFileName: 'Aashu_Bhaskar_Resume.pdf',
   },
 

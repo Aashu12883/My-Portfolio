@@ -19,6 +19,7 @@ My-Portfolio/
 │   ├── projects.js     # Verified project data sourced from GitHub repos
 │   └── main.js         # Filtering, modals, theme toggle, form & visitor counter
 └── assets/
+    ├── Aashu_Bhaskar_Resume.pdf
     ├── favicon.svg
     ├── profile-hero.jpg
     └── profile-about.jpg
